@@ -7,8 +7,11 @@
 ## Project Overview
 Despite Universal Health Coverage (UHC) reforms and Kenya’s transition from the National Health Insurance Fund (NHIF) to the **Social Health Authority (SHA)**, millions of registered Kenyans remain without active insurance coverage due to financial constraints, informal employment, and geographic barriers.
 
-**CareGap Kenya** analyzes data from the **2022 Kenya Demographic and Health Survey (KDHS)** across all 47 counties—covering men, women, and children—to map regional coverage disparities, segment vulnerable household archetypes via clustering, and build explainable machine learning classifiers that predict health insurance exclusion risk to guide targeted SHA enrollment and subsidy allocation.
+**CareGap Kenya** analyzes data from the **2022 Kenya Demographic and Health Survey (KDHS)** across all 47 counties—covering men, women, and children—to map regional coverage disparities, segment vulnerable household archetypes via clustering, and build explainable machine learning classifiers that predict health insurance exclusion risk to guide targeted SHA enrollment and subsidy allocation. 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ypnbfhy5qobk4ugq64j7vb.streamlit.app/)
 
+- **Live Interactive Dashboard:** [CareGap Kenya Streamlit App](https://ypnbfhy5qobk4ugq64j7vb.streamlit.app/)
+- **Master Analysis Notebook:** [`FINAL_CareGap_Kenya_Master_Pipeline_2022_2026.ipynb`](./FINAL_CareGap_Kenya_Master_Pipeline_2022_2026.ipynb)
 ---
 
 ## Key Research Questions
