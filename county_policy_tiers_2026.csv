@@ -1,0 +1,49 @@
+county,2022,2025-2026,Change_pp,Share_of_Uninsured_2025_%,EBI_Score,SHIF_Lapse_Rate_%,Policy_Tier
+Nairobi,53.48,57.67,4.19,13.6,100.0,40.7,Tier 1: Acute Exclusion & High-Volume Hub
+Kiambu,58.56,58.62,0.06,6.46,48.3,28.31,Tier 1: Acute Exclusion & High-Volume Hub
+Nakuru,67.09,55.05,-12.04,4.67,32.8,48.32,Tier 3: Informal Sector & SHIF Retention Focus
+Meru,76.38,72.23,-4.15,3.55,32.7,61.7,Tier 1: Acute Exclusion & High-Volume Hub
+Bungoma,81.57,66.56,-15.01,3.72,31.6,73.76,Tier 3: Informal Sector & SHIF Retention Focus
+Narok,84.77,76.94,-7.83,3.19,31.3,54.65,Tier 1: Acute Exclusion & High-Volume Hub
+Kilifi,88.27,66.26,-22.01,3.21,27.1,58.68,Tier 3: Informal Sector & SHIF Retention Focus
+Kakamega,80.21,57.49,-22.72,3.32,24.3,68.93,Tier 3: Informal Sector & SHIF Retention Focus
+Machakos,67.22,58.05,-9.17,3.14,23.2,58.04,Tier 3: Informal Sector & SHIF Retention Focus
+Kitui,88.21,67.16,-21.05,2.59,22.2,59.6,Tier 3: Informal Sector & SHIF Retention Focus
+Migori,85.69,62.98,-22.71,2.59,20.8,56.77,Tier 3: Informal Sector & SHIF Retention Focus
+Kisii,73.05,61.65,-11.4,2.49,19.6,62.87,Tier 3: Informal Sector & SHIF Retention Focus
+Mombasa,70.6,53.61,-16.99,2.82,19.3,52.05,Tier 4: Consolidation & Universal Maintenance
+Siaya,90.48,66.86,-23.62,2.21,18.8,68.7,Tier 3: Informal Sector & SHIF Retention Focus
+Trans Nzoia,83.0,71.51,-11.49,2.04,18.6,54.59,Tier 2: High-Rate Rural / ASAL Outreach Priority
+Murang'a,,66.43,,2.09,17.7,43.33,Tier 3: Informal Sector & SHIF Retention Focus
+Homa Bay,83.05,56.53,-26.52,2.34,16.9,64.97,Tier 3: Informal Sector & SHIF Retention Focus
+Uasin Gishu,62.86,51.37,-11.49,2.49,16.3,51.85,Tier 4: Consolidation & Universal Maintenance
+West Pokot,92.37,73.81,-18.56,1.71,16.1,54.43,Tier 2: High-Rate Rural / ASAL Outreach Priority
+Busia,86.41,62.47,-23.94,1.98,15.8,71.65,Tier 3: Informal Sector & SHIF Retention Focus
+Makueni,83.14,60.24,-22.9,1.84,14.1,64.91,Tier 3: Informal Sector & SHIF Retention Focus
+Kwale,88.86,61.38,-27.48,1.74,13.6,89.03,Tier 3: Informal Sector & SHIF Retention Focus
+Kisumu,78.74,50.38,-28.36,2.09,13.4,59.27,Tier 4: Consolidation & Universal Maintenance
+Turkana,77.12,68.11,-9.01,1.48,12.9,63.98,Tier 3: Informal Sector & SHIF Retention Focus
+Tana River,94.7,86.33,-8.37,1.15,12.7,53.05,Tier 2: High-Rate Rural / ASAL Outreach Priority
+Garissa,92.37,76.81,-15.56,1.21,11.8,64.09,Tier 2: High-Rate Rural / ASAL Outreach Priority
+Kajiado,66.55,49.46,-17.09,1.79,11.3,36.01,Tier 4: Consolidation & Universal Maintenance
+Mandera,93.91,75.91,-18.0,1.14,11.0,74.65,Tier 2: High-Rate Rural / ASAL Outreach Priority
+Kericho,64.75,50.17,-14.58,1.63,10.4,45.56,Tier 4: Consolidation & Universal Maintenance
+Nandi,79.7,52.47,-27.23,1.48,9.9,54.05,Tier 4: Consolidation & Universal Maintenance
+Bomet,64.55,45.18,-19.37,1.62,9.3,71.06,Tier 4: Consolidation & Universal Maintenance
+Nyamira,82.16,60.41,-21.75,1.14,8.8,71.91,Tier 3: Informal Sector & SHIF Retention Focus
+Wajir,87.81,66.15,-21.66,1.03,8.7,73.63,Tier 3: Informal Sector & SHIF Retention Focus
+Marsabit,92.68,70.64,-22.04,0.96,8.6,50.67,Tier 2: High-Rate Rural / ASAL Outreach Priority
+Vihiga,81.76,56.88,-24.88,1.05,7.6,71.52,Tier 3: Informal Sector & SHIF Retention Focus
+Baringo,77.59,57.78,-19.81,1.03,7.6,40.34,Tier 3: Informal Sector & SHIF Retention Focus
+Laikipia,56.52,53.74,-2.78,0.9,6.2,41.18,Tier 4: Consolidation & Universal Maintenance
+Nyandarua,64.37,49.6,-14.77,0.95,6.0,55.01,Tier 4: Consolidation & Universal Maintenance
+Isiolo,70.05,81.51,11.46,0.57,5.9,44.99,Tier 2: High-Rate Rural / ASAL Outreach Priority
+Embu,60.26,46.73,-13.53,0.88,5.2,58.65,Tier 4: Consolidation & Universal Maintenance
+Tharaka Nithi,74.81,53.85,-20.96,0.69,4.7,63.31,Tier 4: Consolidation & Universal Maintenance
+Samburu,86.14,59.02,-27.12,0.59,4.4,78.11,Tier 3: Informal Sector & SHIF Retention Focus
+Kirinyaga,61.37,37.89,-23.48,0.83,4.0,68.57,Tier 4: Consolidation & Universal Maintenance
+Taita Taveta,77.71,42.66,-35.05,0.53,2.9,69.94,Tier 4: Consolidation & Universal Maintenance
+Nyeri,56.68,32.33,-24.35,0.68,2.8,65.2,Tier 4: Consolidation & Universal Maintenance
+Elgeyo Marakwet,72.55,33.76,-38.79,0.52,2.2,60.9,Tier 4: Consolidation & Universal Maintenance
+Lamu,71.14,56.2,-14.94,0.27,1.9,66.61,Tier 3: Informal Sector & SHIF Retention Focus
+Murang'A,73.07,,,,,,Tier 4: Consolidation & Universal Maintenance
